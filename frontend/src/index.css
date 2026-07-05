@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-background text-white;
+  font-family: 'Inter', sans-serif;
+}
+
+.glass {
+  @apply bg-surface bg-opacity-60 backdrop-blur-xl border border-white border-opacity-10;
+}
+
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary;
+}
+
+.btn-primary {
+  @apply px-6 py-2 rounded-xl bg-gradient-to-r from-primary to-secondary font-semibold hover:scale-105 transition-transform;
+}
+
+.input-field {
+  @apply w-full bg-slate-900 border border-slate-700 rounded-xl px-5 py-3 focus:border-primary focus:outline-none transition-all duration-200 placeholder:text-slate-600;
+}
+
+.input-with-icon {
+  @apply pl-12;
+}

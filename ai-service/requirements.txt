@@ -1,0 +1,10 @@
+flask
+flask-cors
+requests
+numpy
+pydub
+scipy
+torch
+torchaudio
+transformers
+bark
